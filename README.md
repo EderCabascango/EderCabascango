@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Wladimir Cabascango 👋</h1>
+<h1 align="center">Hola, soy Wladimir Cabascango</h1>
 <h3 align="center">Data Scientist & MLOps Engineer · Founder de <a href="https://wladimircabascango.vercel.app/">Fuyu</a></h3>
 
 <p align="center">
