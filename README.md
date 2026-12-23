@@ -39,7 +39,31 @@ Ingeniero en Telecomunicaciones convertido en científico de datos. Construyo so
 ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
-### Proyectos destacados
+### Productos en Fuyu 🔒
+
+> Repositorios privados: son productos comerciales de Fuyu. Puedo mostrar demos y arquitectura en una entrevista o reunión.
+
+**🧠 FAS · Fuyu Agent System**: plataforma multi-cliente de agentes de IA para empresas.
+Habilita, desde un panel de administración, agentes listos por cliente (ventas, soporte, cobranza y asistente interno) que se conectan a cualquier ERP mediante un contrato de API estándar y un conector **MCP** propio. Incluye guardrails de seguridad, permisos por rol (least privilege), aprobación humana en decisiones sensibles, trazabilidad de los datos detrás de cada decisión y métricas de observabilidad por agente. Es agnóstica de nube y de proveedor de modelos.
+`LangGraph` `MCP` `RAG` `Text-to-SQL` `LLMOps` `Python`
+
+**🌹 Fuyu Cortex**: ERP para el sector florícola con agentes integrados.
+Cubre el flujo completo pedido → confirmación → despacho → factura. Los pedidos llegan por WhatsApp, correo o Teams a un agente de ventas conversacional que consulta disponibilidad por variedad y largo, aplica las políticas comerciales (RAG) y solo crea el pedido cuando el cliente confirma; los descuentos pasan a aprobación del gerente. Incluye un asistente de gestión interna que responde en lenguaje natural sobre los datos del ERP.
+`LLM Agents` `RAG` `Text-to-SQL` `Cloudflare Workers` `SQL`
+
+**📡 Fuyu Core AI**: capa de IA para proveedores de internet (ISP).
+Agentes sobre WhatsApp para soporte técnico de nivel 1 con escalamiento a técnicos, validación de comprobantes de pago contra fraude (texto, imágenes y notas de voz), cobranza y ventas de planes, más un asistente interno para administradores y cobradores sobre los datos del ERP.
+`Multimodal LLMs` `WhatsApp API` `RAG` `MCP` `Python`
+
+**📉 Predicción de churn y morosidad para ISP**: modelo de ML de punta a punta.
+Pipeline desde la ingesta de datos de clientes hasta la predicción de abandono y riesgo de mora, sobre una arquitectura de datos adaptable a distintos ISP, para priorizar acciones de retención y cobro. Es la base de mi trabajo de titulación.
+`scikit-learn` `Feature Engineering` `MLOps` `SQL`
+
+**💬 Agente de ventas Fuyu**: agente conversacional en WhatsApp.
+Atiende prospectos, responde preguntas sobre los servicios, agenda citas virtuales en un calendario propio y pasa la conversación a un humano cuando el cliente lo pide.
+`LangChain` `LangGraph` `WhatsApp`
+
+### Proyectos open source
 
 | Proyecto | Qué resuelve | Tecnología |
 |---|---|---|
