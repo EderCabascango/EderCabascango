@@ -11,12 +11,10 @@
 
 ### Sobre mí
 
-Ingeniero en Telecomunicaciones convertido en científico de datos. Construyo soluciones de IA que resuelven problemas concretos de negocio: modelos de machine learning, pipelines en la nube y agentes con LLMs.
-
-- 🚀 Fundador de **Fuyu**: soluciones de datos e IA para proveedores de internet y florícolas en Ecuador.
-- 📡 Experiencia en **telecomunicaciones** y **retail**: predicción de churn y morosidad.
-- 🤖 Hoy trabajo en **agentes de IA**, **RAG** y **LLMOps** (monitoreo y fallas de LLMs en producción).
-- 📍 Quito, Ecuador · Español nativo · Inglés B1–B2
+- 🚀 Fundador de **Fuyu**: datos e IA para ISP y florícolas
+- 🤖 Agentes de IA · RAG · LLMOps
+- 📡 Telecom y retail: churn y morosidad
+- 📍 Quito, Ecuador · Inglés B1–B2
 
 ### Stack
 
@@ -41,27 +39,34 @@ Ingeniero en Telecomunicaciones convertido en científico de datos. Construyo so
 
 ### Productos en Fuyu 🔒
 
-> Repositorios privados: son productos comerciales de Fuyu. Puedo mostrar demos y arquitectura en una entrevista o reunión.
+> Privados (productos comerciales). Demo disponible en entrevista.
 
-**🧠 FAS · Fuyu Agent System**: plataforma multi-cliente de agentes de IA para empresas.
-Habilita, desde un panel de administración, agentes listos por cliente (ventas, soporte, cobranza y asistente interno) que se conectan a cualquier ERP mediante un contrato de API estándar y un conector **MCP** propio. Incluye guardrails de seguridad, permisos por rol (least privilege), aprobación humana en decisiones sensibles, trazabilidad de los datos detrás de cada decisión y métricas de observabilidad por agente. Es agnóstica de nube y de proveedor de modelos.
-`LangGraph` `MCP` `RAG` `Text-to-SQL` `LLMOps` `Python`
+```mermaid
+flowchart LR
+    A["💬 WhatsApp"] --> FAS
+    B["📧 Correo"] --> FAS
+    C["👥 Teams"] --> FAS
+    subgraph FAS["🧠 FAS · Fuyu Agent System"]
+        direction TB
+        V["Ventas"]
+        S["Soporte"]
+        K["Cobranza"]
+        I["Asistente interno"]
+        G["🛡️ Guardrails + 📊 Métricas"]
+    end
+    FAS -->|"API + MCP"| E1["🌹 Fuyu Cortex<br/>ERP florícola"]
+    FAS -->|"API + MCP"| E2["📡 Fuyu Core<br/>ERP para ISP"]
+    FAS -->|"API + MCP"| E3["🏢 ERP del cliente"]
+    E2 --> M["📉 Modelo churn y mora"]
+```
 
-**🌹 Fuyu Cortex**: ERP para el sector florícola con agentes integrados.
-Cubre el flujo completo pedido → confirmación → despacho → factura. Los pedidos llegan por WhatsApp, correo o Teams a un agente de ventas conversacional que consulta disponibilidad por variedad y largo, aplica las políticas comerciales (RAG) y solo crea el pedido cuando el cliente confirma; los descuentos pasan a aprobación del gerente. Incluye un asistente de gestión interna que responde en lenguaje natural sobre los datos del ERP.
-`LLM Agents` `RAG` `Text-to-SQL` `Cloudflare Workers` `SQL`
-
-**📡 Fuyu Core AI**: capa de IA para proveedores de internet (ISP).
-Agentes sobre WhatsApp para soporte técnico de nivel 1 con escalamiento a técnicos, validación de comprobantes de pago contra fraude (texto, imágenes y notas de voz), cobranza y ventas de planes, más un asistente interno para administradores y cobradores sobre los datos del ERP.
-`Multimodal LLMs` `WhatsApp API` `RAG` `MCP` `Python`
-
-**📉 Predicción de churn y morosidad para ISP**: modelo de ML de punta a punta.
-Pipeline desde la ingesta de datos de clientes hasta la predicción de abandono y riesgo de mora, sobre una arquitectura de datos adaptable a distintos ISP, para priorizar acciones de retención y cobro. Es la base de mi trabajo de titulación.
-`scikit-learn` `Feature Engineering` `MLOps` `SQL`
-
-**💬 Agente de ventas Fuyu**: agente conversacional en WhatsApp.
-Atiende prospectos, responde preguntas sobre los servicios, agenda citas virtuales en un calendario propio y pasa la conversación a un humano cuando el cliente lo pide.
-`LangChain` `LangGraph` `WhatsApp`
+| Producto | Qué hace | Stack |
+|---|---|---|
+| 🧠 **FAS** | Plataforma de agentes de IA para varios clientes, conectada a cualquier ERP | LangGraph · MCP · RAG · LLMOps |
+| 🌹 **Fuyu Cortex** | ERP florícola: pedido → confirmación → despacho → factura | Agentes · Text-to-SQL · Cloudflare |
+| 📡 **Fuyu Core AI** | Soporte N1, validación de pagos, cobranza y ventas para ISP | LLMs multimodales · WhatsApp |
+| 📉 **Churn y mora ISP** | Predice qué clientes se van o dejan de pagar | scikit-learn · MLOps · SQL |
+| 💬 **Agente de ventas** | Atiende prospectos y agenda citas por WhatsApp | LangChain · LangGraph |
 
 ### Proyectos open source
 
